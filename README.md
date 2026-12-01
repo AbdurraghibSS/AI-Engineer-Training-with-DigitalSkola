@@ -26,7 +26,7 @@ Repo ini mendokumentasikan perjalanan saya mengikuti bootcamp **AI Engineer** di
 
 **📈 Progres · *Progress***
 
-`██████████░░░░░░░░░░` **48%** &nbsp;<sub>(11 dari 23 sesi selesai · *11 of 23 sessions done*)</sub>
+`█████████████░░░░░░░` **65%** &nbsp;<sub>(15 dari 23 sesi selesai · *15 of 23 sessions done*)</sub>
 
 </div>
 
@@ -290,13 +290,13 @@ Proyek kedua: <i>pipeline</i> data utuh dari pengambilan, pembersihan, penyimpan
 </details>
 
 <details>
-<summary>⏳ <b>Sesi 12</b> &nbsp;💬 <b>NLP & LLM di Azure OpenAI</b> &nbsp;<sub>· Senin, 23 November 2026</sub></summary>
+<summary>✅ <b>Sesi 12</b> &nbsp;💬 <b>NLP & LLM di Azure OpenAI</b> &nbsp;<sub>· Senin, 23 November 2026</sub></summary>
 <br>
 
 <table><tr><td>
 
-Dasar NLP dan LLM, <i>prompt engineering</i>, serta memanggil model lewat Azure OpenAI.<br>
-<i>NLP and LLM fundamentals, prompt engineering, and calling models through Azure OpenAI.</i>
+Dasar NLP dan LLM, serta cara memilih layanan Azure AI yang tepat untuk teks, suara, dan tanya-jawab dari dokumen.<br>
+<i>NLP and LLM fundamentals, and how to pick the right Azure AI service for text, speech, and document Q&A.</i>
 
 <img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik01LjQ4MyAyMS4zSDI0TDE0LjAyNSA0LjAxM2wtMy4wMzggOC4zNDcgNS44MzYgNi45MzhMNS40ODMgMjEuM3pNMTMuMjMgMi43TDYuMTA1IDguNjc3IDAgMTkuMjUzaDUuNTA1di4wMTRMMTMuMjMgMi43eiIvPjwvc3ZnPg%3D%3D" alt="Azure OpenAI"/> <img src="https://img.shields.io/badge/LLM-412991?style=flat-square" alt="LLM"/> <img src="https://img.shields.io/badge/Prompt%20Engineering-412991?style=flat-square" alt="Prompt Engineering"/>
 
@@ -311,13 +311,13 @@ Dasar NLP dan LLM, <i>prompt engineering</i>, serta memanggil model lewat Azure 
 <sub><i>Phase 2 · LLM, RAG & Agentic AI</i> · Sesi 13–18 · 25 November – 7 Desember 2026</sub>
 
 <details>
-<summary>⏳ <b>Sesi 13</b> &nbsp;🔎 <b>Azure AI Search & Semantic Search</b> &nbsp;<sub>· Rabu, 25 November 2026</sub></summary>
+<summary>✅ <b>Sesi 13</b> &nbsp;🔎 <b>Azure AI Search & Semantic Search</b> &nbsp;<sub>· Rabu, 25 November 2026</sub></summary>
 <br>
 
 <table><tr><td>
 
-Membuat indeks dokumen di Azure AI Search, <i>embedding</i>, <i>vector search</i>, dan <i>semantic ranking</i>.<br>
-<i>Building document indexes in Azure AI Search, embeddings, vector search, and semantic ranking.</i>
+Bagaimana AI memakai informasi: <i>retrieval</i>, <i>embedding</i>, pencarian <i>keyword</i>/<i>vector</i>/<i>hybrid</i>, <i>semantic ranking</i>, dan <i>grounding</i>.<br>
+<i>How AI uses information: retrieval, embeddings, keyword/vector/hybrid search, semantic ranking, and grounding.</i>
 
 <img src="https://img.shields.io/badge/Azure%20AI%20Search-0078D4?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik01LjQ4MyAyMS4zSDI0TDE0LjAyNSA0LjAxM2wtMy4wMzggOC4zNDcgNS44MzYgNi45MzhMNS40ODMgMjEuM3pNMTMuMjMgMi43TDYuMTA1IDguNjc3IDAgMTkuMjUzaDUuNTA1di4wMTRMMTMuMjMgMi43eiIvPjwvc3ZnPg%3D%3D" alt="Azure AI Search"/> <img src="https://img.shields.io/badge/Vector%20Search-8A2BE2?style=flat-square" alt="Vector Search"/>
 
@@ -328,7 +328,7 @@ Membuat indeks dokumen di Azure AI Search, <i>embedding</i>, <i>vector search</i
 </details>
 
 <details>
-<summary>⏳ <b>Sesi 14</b> &nbsp;📚 <b>RAG di Azure AI Foundry (LangChain)</b> &nbsp;<sub>· Jumat, 27 November 2026</sub></summary>
+<summary>✅ <b>Sesi 14</b> &nbsp;📚 <b>RAG di Azure AI Foundry (LangChain)</b> &nbsp;<sub>· Jumat, 27 November 2026</sub></summary>
 <br>
 
 <table><tr><td>
@@ -345,7 +345,7 @@ Membuat indeks dokumen di Azure AI Search, <i>embedding</i>, <i>vector search</i
 </details>
 
 <details>
-<summary>⏳ <b>Sesi 15</b> &nbsp;🤖 <b>PROJECT 3 · AI-Powered Chatbot (RAG) di Azure</b> ⭐ &nbsp;<sub>· Senin, 30 November 2026</sub></summary>
+<summary>✅ <b>Sesi 15</b> &nbsp;🤖 <b>PROJECT 3 · AI-Powered Chatbot (RAG) di Azure</b> ⭐ &nbsp;<sub>· Senin, 30 November 2026</sub></summary>
 <br>
 
 <table><tr><td>
