@@ -1,0 +1,14 @@
+# Ekstraksi PDF (+ tesseract-ocr & tesseract-ocr-ind di sistem untuk halaman gambar)
+pymupdf
+pytesseract
+pillow
+
+# RAG
+fastembed
+qdrant-client
+openai
+python-dotenv
+pandas
+
+# Notebook
+ipykernel

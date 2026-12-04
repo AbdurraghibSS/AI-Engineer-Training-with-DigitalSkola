@@ -50,3 +50,9 @@ sesi-13-azure-ai-search-semantic-search/Session 13.pdf
 sesi-14-rag-azure-ai-foundry-langchain/Introduction to RAG*.pdf
 sesi-15-project-3-ai-chatbot-rag-azure/asisten-hr/
 proyek/03-ai-chatbot-rag-azure/mini-project3.docx
+
+# Mini Project 3: PDF sumber BNPB, cukup link di data/README.md
+proyek/03-ai-chatbot-rag-azure/data/raw/
+
+# File lock LibreOffice
+.~lock.*#
