@@ -1,0 +1,8 @@
+.venv
+__pycache__
+*.pyc
+.env
+outputs
+miniproject4.docx
+.~lock.*
+README.md

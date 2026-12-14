@@ -31,6 +31,7 @@ sesi-*/*.zip
 # Artefak Python lokal
 __pycache__/
 venv/
+.venv/
 
 # Dataset dan brief tugas dari tutor
 **/employee_attrition.csv
@@ -56,3 +57,7 @@ proyek/03-ai-chatbot-rag-azure/data/raw/
 
 # File lock LibreOffice
 .~lock.*#
+
+# Mini Project 4: brief tutor, hasil uji & screenshot (dibuat ulang dengan cli.py)
+proyek/04-azure-ai-infrastructure/miniproject4.docx
+proyek/04-azure-ai-infrastructure/outputs/
